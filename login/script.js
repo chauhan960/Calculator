@@ -14,7 +14,7 @@ function render() {
   const users = readData();
   list.innerHTML = "";
   if (users.length === 0) {
-    list.innerHTML = "<p>savd of users </p>";
+    list.innerHTML = "<p>saved of users </p>";
     return;
   }
   users.forEach(u => {
